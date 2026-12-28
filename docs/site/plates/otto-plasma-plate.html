@@ -1,0 +1,1200 @@
+<figure
+  class="op-plate"
+  data-otto-plasma
+  aria-label="Pipeline Core Data HLM et OTTO : exports CSV bruts ERP dès 2 fichiers, normalisation otto build et audit otto audit en local sans PII, 7 fichiers CSV Core Data HLM dont communes généré automatiquement, livraison otto push vers PIERRE et accès direct pour tout agent IA, score 49 sur 50 et 5 sur 5 en abstention à OTTO-bench sans documentation"
+>
+  <!-- Filet pixel de progression 2 px intégré au bord supérieur -->
+  <div class="op-progress" aria-hidden="true">
+    <span class="op-pseg op-pseg--1"><i data-op-seg="0"></i></span>
+    <span class="op-pseg op-pseg--2"><i data-op-seg="1"></i></span>
+    <span class="op-pseg op-pseg--3"><i data-op-seg="2"></i></span>
+    <span class="op-pseg op-pseg--4"><i data-op-seg="3"></i></span>
+  </div>
+
+  <div class="op-stage" data-op-stage>
+    <!-- Frontière verticale discrète LOCAL | AGENTS -->
+    <div class="op-frontier" data-op-frontier aria-hidden="true"></div>
+
+    <!-- Couche SVG unique : rails horizontaux droits, ports carrés et trains de pixels -->
+    <svg class="op-rails" data-op-rails aria-hidden="true"></svg>
+
+    <!-- Relais `otto push →` aligné sur le flux horizontal vers PIERRE -->
+    <div class="op-push" data-op-push aria-hidden="true">otto push →</div>
+
+    <div class="op-grid">
+      <!-- ═══ 01 · EXPORTS BRUTS ERP ═══ -->
+      <section class="op-col" data-op-col="0">
+        <header class="op-head">
+          <span class="op-num">01</span>
+          <strong>Exports bruts ERP</strong>
+        </header>
+
+        <div class="op-card op-card--raw" data-op-box="0">
+          <p class="op-erp-list">Ulis · Ikos · Aravis…</p>
+
+          <div class="op-files">
+            <div class="op-file op-file--1" data-op-file="0">
+              <span class="op-fname">PATRIMOINE.CSV</span>
+              <span class="op-fmeta">WIN-1252</span>
+            </div>
+            <div class="op-file op-file--2" data-op-file="1">
+              <span class="op-fname">BAUX.CSV</span>
+              <span class="op-fmeta">DD/MM/YY</span>
+            </div>
+            <div class="op-file op-file--3" data-op-file="2">
+              <span class="op-fname">+ 4 modules</span>
+              <span class="op-fmeta">optionnels</span>
+            </div>
+          </div>
+
+          <div class="op-warts" aria-label="Exemples de formats ERP bruts absorbés automatiquement">
+            <span data-op-wart="0">14/05/2026</span>
+            <span data-op-wart="1">1 234,50 €</span>
+            <span data-op-wart="2">06 12…</span>
+            <span data-op-wart="3">OUI · N/A</span>
+          </div>
+
+          <p class="op-foot">Dès <strong>2 fichiers</strong> · 0 nettoyage SQL</p>
+        </div>
+      </section>
+
+      <div class="op-gap" aria-hidden="true"></div>
+
+      <!-- ═══ 02 · OTTO (BUILD + AUDIT EN LOCAL) ═══ -->
+      <section class="op-col" data-op-col="1">
+        <header class="op-head">
+          <span class="op-num">02</span>
+          <strong>OTTO</strong>
+          <span class="op-tag op-tag--local"
+            ><i class="op-px-dot" aria-hidden="true"></i>100 % local</span
+          >
+        </header>
+
+        <div class="op-card op-card--otto" data-op-box="1">
+          <!-- Bloc Normalisation : otto build -->
+          <div class="op-block" data-op-stage-box="0">
+            <div class="op-block-head">
+              <div class="op-sprite-box">
+                <img
+                  class="op-otto-sprite"
+                  data-op-otto
+                  src="./brand/otto.svg"
+                  width="40"
+                  height="40"
+                  alt="OTTO"
+                />
+              </div>
+              <div class="op-block-meta">
+                <div class="op-cmd-row">
+                  <code>otto build</code>
+                  <span>normalise</span>
+                  <b class="op-chk" aria-hidden="true">✓</b>
+                </div>
+                <div class="op-pxbar" data-op-bar="0">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="op-rules">
+              <div class="op-rule" data-op-rule="0">
+                <span class="op-r-from">WIN-1252 · ;</span>
+                <span class="op-r-arr">→</span>
+                <span class="op-r-to">UTF-8 · ,</span>
+              </div>
+              <div class="op-rule" data-op-rule="1">
+                <span class="op-r-from">14/05/2026</span>
+                <span class="op-r-arr">→</span>
+                <span class="op-r-to">2026-05-14</span>
+              </div>
+              <div class="op-rule" data-op-rule="2">
+                <span class="op-r-from">1 234,50 € · N/A</span>
+                <span class="op-r-arr">→</span>
+                <span class="op-r-to">1234.50 · ∅</span>
+              </div>
+              <div class="op-rule" data-op-rule="3">
+                <span class="op-r-from">ancien INSEE</span>
+                <span class="op-r-arr">→</span>
+                <span class="op-r-to">COG + communes</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloc Audit : otto audit -->
+          <div class="op-block op-block--audit" data-op-stage-box="1">
+            <div class="op-cmd-row">
+              <code>otto audit</code>
+              <span>gatekeeper local · 0 cloud</span>
+              <b class="op-chk" aria-hidden="true">✓</b>
+            </div>
+            <div class="op-pxbar" data-op-bar="1">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+
+            <div class="op-gates">
+              <div class="op-gate op-gate--err" data-op-gate="0">
+                <b>0 ERROR</b><span>bloquant</span>
+              </div>
+              <div class="op-gate op-gate--warn" data-op-gate="1">
+                <b>WARNING</b><span>toléré ERP</span>
+              </div>
+              <div class="op-gate op-gate--pii" data-op-gate="2">
+                <b>--no-pii</b><span>RGPD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="op-gap" aria-hidden="true"></div>
+
+      <!-- ═══ 03 · CORE DATA HLM (7 CSV + META) ═══ -->
+      <section class="op-col" data-op-col="2">
+        <header class="op-head">
+          <span class="op-num">03</span>
+          <strong>Core Data HLM</strong>
+          <span class="op-tag op-tag--cyan">7 CSV</span>
+        </header>
+
+        <div class="op-card op-card--core" data-op-box="2">
+          <ul class="op-strata">
+            <li class="op-row--req" data-op-band="0">
+              <i aria-hidden="true"></i>
+              <span>patrimoine.csv</span>
+              <em class="op-pill-req">requis</em>
+            </li>
+            <li class="op-row--req" data-op-band="1">
+              <i aria-hidden="true"></i>
+              <span>baux.csv</span>
+              <em class="op-pill-req">requis</em>
+            </li>
+            <li class="op-row--auto" data-op-band="2">
+              <i aria-hidden="true"></i>
+              <span>communes.csv</span>
+              <em class="op-pill-auto">généré</em>
+            </li>
+            <li class="op-row--opt" data-op-band="3">
+              <i aria-hidden="true"></i>
+              <span>ecritures_locataires.csv</span>
+            </li>
+            <li class="op-row--opt" data-op-band="4">
+              <i aria-hidden="true"></i>
+              <span>reclamations.csv</span>
+            </li>
+            <li class="op-row--opt" data-op-band="5">
+              <i aria-hidden="true"></i>
+              <span>candidatures.csv</span>
+            </li>
+            <li class="op-row--opt" data-op-band="6">
+              <i aria-hidden="true"></i>
+              <span>bons_travaux.csv</span>
+            </li>
+          </ul>
+
+          <div class="op-core-foot">
+            <span>+ meta.json</span>
+            <span>.zip · CSV · .sqlite</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="op-gap op-gap--frontier" aria-hidden="true"></div>
+
+      <!-- ═══ 04 · AGENTS IA + OTTO-BENCH 49/50 ═══ -->
+      <section class="op-col" data-op-col="3">
+        <header class="op-head">
+          <span class="op-num">04</span>
+          <strong>Agents IA</strong>
+        </header>
+
+        <div class="op-out">
+          <div class="op-pierre" data-op-agent="0">
+            <img
+              class="op-pierre-sprite"
+              data-op-pierre-sprite
+              src="./brand/pierre.svg"
+              width="34"
+              height="34"
+              alt="PIERRE"
+            />
+            <div>
+              <strong>PIERRE</strong>
+              <span>Application HLM · Open code</span>
+            </div>
+          </div>
+
+          <div class="op-peers" data-op-agent="1">
+            <strong>Claude · ChatGPT · Mistral</strong>
+            <span>Codex · DuckDB · SQLite · BI</span>
+          </div>
+
+          <!-- Jonction verticale pixel Agents -> OTTO-bench -->
+          <div class="op-vdrop" data-op-vdrop aria-hidden="true">
+            <span class="op-vdrop-track"></span>
+            <span class="op-vdrop-pkt" data-op-vpkt></span>
+          </div>
+
+          <div class="op-bench" data-op-bench>
+            <div class="op-bench-top">
+              <div class="op-score"><strong data-op-score>49</strong><span>/50</span></div>
+              <div class="op-bench-meta">
+                <strong>OTTO-bench</strong>
+                <span>zéro doc · <b>5/5</b> abstention</span>
+              </div>
+            </div>
+            <div class="op-matrix" data-op-matrix aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</figure>
+
+<style>
+  .op-plate {
+    --op-bg: #090c12;
+    --op-surface: #101521;
+    --op-well: #151c2c;
+    --op-deep: #0b0f18;
+    --op-line: rgba(164, 186, 232, 0.13);
+    --op-line-mid: rgba(164, 186, 232, 0.24);
+    --op-ink: #f3f6fc;
+    --op-ink-2: #c8d3e8;
+    --op-muted: #7f8eab;
+
+    --op-warm: #ff7a3d;
+    --op-coral: #ff3370;
+    --op-gold: #ffd94a;
+    --op-lime: #c4ff3d;
+    --op-mint: #3be38e;
+    --op-cyan: #47d6ff;
+    --op-cobalt: #3b7bff;
+
+    margin: 0;
+    border-radius: 6px;
+    border: 1px solid rgba(164, 186, 232, 0.18);
+    background: var(--op-bg);
+    color: var(--op-ink);
+    font-family: var(--font-sans);
+    overflow: hidden;
+    box-shadow:
+      0 1px 0 inset rgba(255, 255, 255, 0.07),
+      0 20px 44px -26px rgba(0, 0, 0, 0.65);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Filet pixel de progression 2 px intégré au sommet */
+  .op-progress {
+    display: grid;
+    grid-template-columns:
+      18px minmax(0, 0.92fr) 20px 20px minmax(0, 1.3fr) 20px 20px minmax(0, 1.02fr)
+      58px 58px minmax(0, 1.06fr) 18px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.04);
+  }
+
+  .op-pseg {
+    display: block;
+    overflow: hidden;
+    border-right: 1px solid var(--op-bg);
+  }
+
+  .op-pseg--1 {
+    grid-column: 1 / 4;
+  }
+  .op-pseg--2 {
+    grid-column: 4 / 7;
+  }
+  .op-pseg--3 {
+    grid-column: 7 / 10;
+  }
+  .op-pseg--4 {
+    grid-column: 10 / 13;
+    border-right: 0;
+  }
+
+  .op-pseg i {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-origin: left center;
+    transform: scaleX(0);
+  }
+
+  .op-pseg--1 i {
+    background: var(--op-warm);
+  }
+  .op-pseg--2 i {
+    background: var(--op-lime);
+  }
+  .op-pseg--3 i {
+    background: var(--op-cyan);
+  }
+  .op-pseg--4 i {
+    background: var(--op-mint);
+  }
+
+  /* Scène principale */
+  .op-stage {
+    position: relative;
+    padding: 20px 18px 20px;
+    background-image:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.018) 0%, transparent 28%),
+      radial-gradient(circle, rgba(180, 202, 245, 0.08) 1px, transparent 1px);
+    background-size:
+      100% 100%,
+      16px 16px;
+  }
+
+  /* Frontière verticale discrète LOCAL | AGENTS */
+  .op-frontier {
+    position: absolute;
+    top: 12px;
+    bottom: 12px;
+    left: 72%;
+    width: 1px;
+    background: repeating-linear-gradient(
+      to bottom,
+      rgba(164, 186, 232, 0.22) 0px,
+      rgba(164, 186, 232, 0.22) 3px,
+      transparent 3px,
+      transparent 7px
+    );
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .op-frontier.is-on {
+    background: repeating-linear-gradient(
+      to bottom,
+      rgba(71, 214, 255, 0.5) 0px,
+      rgba(71, 214, 255, 0.5) 3px,
+      transparent 3px,
+      transparent 7px
+    );
+  }
+
+  /* Couche SVG unique (rails droits, ports carrés et trains de pixels) */
+  .op-rails {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 3;
+    overflow: visible;
+  }
+
+  /* Pastille relais `otto push →` alignée sur le rail horizontal vers PIERRE */
+  .op-push {
+    position: absolute;
+    top: 25%;
+    left: 72%;
+    transform: translate(-50%, -50%);
+    padding: 4px 8px;
+    background: #0d1320;
+    border: 1px solid rgba(164, 186, 232, 0.26);
+    border-radius: 3px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--op-ink-2);
+    white-space: nowrap;
+    line-height: 1.2;
+    pointer-events: none;
+    z-index: 4;
+    transition:
+      border-color 140ms steps(2),
+      background-color 140ms steps(2),
+      color 140ms steps(2);
+  }
+
+  .op-push.is-on {
+    border-color: var(--op-mint);
+    background: #0e221e;
+    color: var(--op-mint);
+  }
+
+  /* Grille 4 colonnes */
+  .op-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns:
+      minmax(0, 0.92fr) 40px minmax(0, 1.3fr) 40px minmax(0, 1.02fr)
+      116px minmax(0, 1.06fr);
+    align-items: stretch;
+  }
+
+  .op-col {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    opacity: 0.62;
+    transition: opacity 220ms ease;
+  }
+
+  .op-col.is-done {
+    opacity: 0.88;
+  }
+  .op-col.is-active,
+  .op-col:hover {
+    opacity: 1;
+  }
+
+  .op-head {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    letter-spacing: -0.01em;
+  }
+
+  .op-num {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--op-muted);
+    transition: color 160ms ease;
+  }
+
+  .op-col[data-op-col='0'].is-active .op-num {
+    color: var(--op-warm);
+  }
+  .op-col[data-op-col='1'].is-active .op-num {
+    color: var(--op-lime);
+  }
+  .op-col[data-op-col='2'].is-active .op-num {
+    color: var(--op-cyan);
+  }
+  .op-col[data-op-col='3'].is-active .op-num {
+    color: var(--op-mint);
+  }
+
+  .op-tag {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .op-tag--local {
+    background: rgba(59, 227, 142, 0.1);
+    border: 1px solid rgba(59, 227, 142, 0.3);
+    color: var(--op-mint);
+  }
+
+  .op-px-dot {
+    width: 5px;
+    height: 5px;
+    background: var(--op-mint);
+    display: inline-block;
+  }
+
+  .op-tag--cyan {
+    background: rgba(71, 214, 255, 0.1);
+    border: 1px solid rgba(71, 214, 255, 0.3);
+    color: var(--op-cyan);
+  }
+
+  .op-card {
+    position: relative;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    padding: 13px;
+    border-radius: 4px;
+    border: 1px solid var(--op-line);
+    background: var(--op-surface);
+    box-shadow: 0 1px 0 inset rgba(255, 255, 255, 0.04);
+    overflow: hidden;
+    transition:
+      border-color 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .op-card--raw.is-hot {
+    border-color: rgba(255, 122, 61, 0.72);
+  }
+  .op-card--otto.is-hot {
+    border-color: rgba(196, 255, 61, 0.7);
+  }
+  .op-card--core.is-hot {
+    border-color: rgba(71, 214, 255, 0.68);
+  }
+
+  /* ─── 01 · Exports bruts ERP ─── */
+  .op-erp-list {
+    margin: 0 0 11px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--op-muted);
+    white-space: nowrap;
+  }
+
+  .op-files {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: auto 0;
+  }
+
+  .op-file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 7px 9px;
+    border: 1px dashed rgba(255, 122, 61, 0.55);
+    background: rgba(255, 122, 61, 0.06);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    transition:
+      transform 150ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 140ms ease,
+      background-color 140ms ease;
+  }
+
+  .op-file--1 {
+    width: 96%;
+    transform: rotate(-1deg);
+  }
+  .op-file--2 {
+    width: 90%;
+    margin-left: 8%;
+    transform: rotate(0.85deg);
+    border-color: rgba(255, 51, 112, 0.55);
+    background: rgba(255, 51, 112, 0.06);
+  }
+  .op-file--3 {
+    width: 93%;
+    margin-left: 2%;
+    transform: rotate(-0.55deg);
+    border-color: rgba(255, 217, 74, 0.45);
+    background: rgba(255, 217, 74, 0.05);
+  }
+
+  .op-file.is-fire {
+    border-style: solid;
+    transform: translateX(4px) rotate(0deg);
+  }
+
+  .op-file--1.is-fire {
+    border-color: var(--op-warm);
+    background: rgba(255, 122, 61, 0.14);
+  }
+  .op-file--2.is-fire {
+    border-color: var(--op-coral);
+    background: rgba(255, 51, 112, 0.14);
+  }
+  .op-file--3.is-fire {
+    border-color: var(--op-gold);
+    background: rgba(255, 217, 74, 0.13);
+  }
+
+  .op-fname {
+    font-weight: 700;
+    color: var(--op-ink);
+    white-space: nowrap;
+  }
+  .op-fmeta {
+    font-size: 9.8px;
+    color: var(--op-warm);
+    white-space: nowrap;
+  }
+  .op-file--2 .op-fmeta {
+    color: var(--op-coral);
+  }
+  .op-file--3 .op-fmeta {
+    color: var(--op-gold);
+  }
+
+  .op-warts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 12px;
+  }
+
+  .op-warts span {
+    padding: 3px 6px;
+    border: 1px solid var(--op-line);
+    background: var(--op-deep);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--op-muted);
+    transition:
+      border-color 120ms steps(2),
+      color 120ms steps(2),
+      background-color 120ms steps(2);
+  }
+
+  .op-warts span.is-ping {
+    border-color: var(--op-gold);
+    background: rgba(255, 217, 74, 0.08);
+    color: var(--op-gold);
+  }
+
+  .op-foot {
+    margin: 11px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--op-line);
+    font-size: 10.5px;
+    color: var(--op-muted);
+    white-space: nowrap;
+  }
+
+  .op-foot strong {
+    color: var(--op-ink);
+  }
+
+  /* ─── 02 · OTTO (build + audit) ─── */
+  .op-card--otto {
+    gap: 10px;
+    justify-content: space-between;
+  }
+
+  .op-block {
+    padding: 10px;
+    border-radius: 3px;
+    border: 1px solid var(--op-line);
+    background: var(--op-deep);
+    transition:
+      border-color 160ms ease,
+      background-color 160ms ease;
+  }
+
+  .op-block.is-running {
+    border-color: rgba(196, 255, 61, 0.65);
+    background: #0e1518;
+  }
+
+  .op-block.is-done {
+    border-color: rgba(59, 227, 142, 0.32);
+  }
+
+  .op-block-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 9px;
+  }
+
+  .op-sprite-box {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    flex: none;
+  }
+
+  .op-otto-sprite {
+    display: block;
+    width: 40px;
+    height: 40px;
+    image-rendering: pixelated;
+    transition: transform 90ms steps(2);
+  }
+
+  .op-block-meta {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .op-cmd-row {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    margin-bottom: 6px;
+    font-size: 11px;
+  }
+
+  .op-cmd-row code {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    font-weight: 800;
+    color: var(--op-ink);
+    white-space: nowrap;
+  }
+
+  .op-cmd-row span {
+    color: var(--op-muted);
+    font-size: 10.2px;
+    white-space: nowrap;
+  }
+
+  .op-chk {
+    margin-left: auto;
+    font-family: var(--font-mono);
+    color: rgba(164, 186, 232, 0.25);
+    transition: color 120ms steps(2);
+  }
+
+  .op-block.is-done .op-chk {
+    color: var(--op-mint);
+  }
+
+  .op-pxbar {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 3px;
+  }
+
+  .op-pxbar i {
+    display: block;
+    height: 5px;
+    background: var(--op-well);
+    transition: background-color 80ms steps(1);
+  }
+
+  .op-pxbar i.is-on {
+    background: var(--op-lime);
+  }
+  .op-block.is-done .op-pxbar i.is-on {
+    background: var(--op-mint);
+  }
+
+  .op-rules {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .op-rule {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 6px;
+    padding: 4px 7px;
+    background: rgba(255, 255, 255, 0.02);
+    border-left: 2px solid var(--op-line-mid);
+    font-family: var(--font-mono);
+    font-size: 9.8px;
+    transition:
+      border-color 120ms steps(2),
+      background-color 120ms steps(2);
+  }
+
+  .op-r-from {
+    color: var(--op-warm);
+    white-space: nowrap;
+    transition: color 120ms steps(2);
+  }
+  .op-r-arr {
+    color: var(--op-muted);
+    transition:
+      color 120ms steps(2),
+      transform 120ms steps(2);
+  }
+  .op-r-to {
+    color: var(--op-muted);
+    text-align: right;
+    white-space: nowrap;
+    transition: color 120ms steps(2);
+  }
+
+  .op-rule.is-now {
+    border-left-color: var(--op-lime);
+    background: rgba(196, 255, 61, 0.09);
+  }
+  .op-rule.is-now .op-r-arr {
+    color: var(--op-lime);
+    transform: translateX(2px);
+  }
+  .op-rule.is-ok {
+    border-left-color: var(--op-mint);
+    background: rgba(59, 227, 142, 0.06);
+  }
+  .op-rule.is-ok .op-r-from {
+    color: var(--op-muted);
+  }
+  .op-rule.is-ok .op-r-arr {
+    color: var(--op-mint);
+  }
+  .op-rule.is-ok .op-r-to {
+    color: var(--op-mint);
+    font-weight: 700;
+  }
+
+  .op-gates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 9px;
+  }
+
+  .op-gate {
+    padding: 5px;
+    border-radius: 2px;
+    border: 1px solid var(--op-line);
+    background: var(--op-surface);
+    font-family: var(--font-mono);
+    text-align: center;
+    line-height: 1.25;
+    transition:
+      border-color 120ms steps(2),
+      background-color 120ms steps(2);
+  }
+
+  .op-gate b {
+    display: block;
+    font-size: 9.8px;
+    font-weight: 800;
+    color: var(--op-ink-2);
+    white-space: nowrap;
+  }
+  .op-gate span {
+    display: block;
+    font-size: 9px;
+    color: var(--op-muted);
+    white-space: nowrap;
+  }
+
+  .op-gate--err.is-on {
+    border-color: rgba(59, 227, 142, 0.55);
+    background: rgba(59, 227, 142, 0.08);
+  }
+  .op-gate--err.is-on b {
+    color: var(--op-mint);
+  }
+  .op-gate--warn.is-on {
+    border-color: rgba(255, 217, 74, 0.5);
+    background: rgba(255, 217, 74, 0.07);
+  }
+  .op-gate--warn.is-on b {
+    color: var(--op-gold);
+  }
+  .op-gate--pii.is-on {
+    border-color: rgba(71, 214, 255, 0.5);
+    background: rgba(71, 214, 255, 0.07);
+  }
+  .op-gate--pii.is-on b {
+    color: var(--op-cyan);
+  }
+
+  /* ─── 03 · 7 CSV Core Data HLM ─── */
+  .op-strata {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-rows: repeat(7, 1fr);
+    gap: 4px;
+    flex: 1 1 auto;
+  }
+
+  .op-strata li {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 8px;
+    border-radius: 2px;
+    border: 1px solid var(--op-line);
+    background: var(--op-deep);
+    font-family: var(--font-mono);
+    font-size: 10.4px;
+    color: var(--op-muted);
+    transform: translateX(-6px);
+    opacity: 0.52;
+    transition:
+      transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 140ms ease,
+      border-color 120ms steps(2),
+      background-color 120ms steps(2),
+      color 120ms steps(2);
+  }
+
+  .op-strata li i {
+    width: 6px;
+    height: 6px;
+    background: var(--op-line-mid);
+    flex: none;
+  }
+  .op-strata li span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .op-strata li em {
+    margin-left: auto;
+    font-style: normal;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 1px 4px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .op-pill-req {
+    background: rgba(71, 214, 255, 0.12);
+    color: var(--op-cyan);
+  }
+  .op-pill-auto {
+    background: rgba(196, 255, 61, 0.14);
+    color: var(--op-lime);
+  }
+
+  .op-strata li.is-locked {
+    transform: translateX(0);
+    opacity: 1;
+    color: var(--op-ink);
+  }
+  .op-strata li.op-row--req.is-locked {
+    border-color: rgba(71, 214, 255, 0.42);
+    background: rgba(71, 214, 255, 0.07);
+  }
+  .op-strata li.op-row--req.is-locked i {
+    background: var(--op-cyan);
+  }
+  .op-strata li.op-row--auto.is-locked {
+    border-color: rgba(59, 227, 142, 0.48);
+    background: rgba(59, 227, 142, 0.08);
+  }
+  .op-strata li.op-row--auto.is-locked i {
+    background: var(--op-lime);
+  }
+  .op-strata li.op-row--opt.is-locked {
+    border-color: rgba(59, 123, 255, 0.36);
+    background: rgba(59, 123, 255, 0.06);
+  }
+  .op-strata li.op-row--opt.is-locked i {
+    background: var(--op-cobalt);
+  }
+  .op-strata li.is-snap {
+    background: rgba(71, 214, 255, 0.18);
+  }
+
+  .op-core-foot {
+    margin-top: 9px;
+    padding-top: 8px;
+    border-top: 1px solid var(--op-line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 9.8px;
+    color: var(--op-muted);
+    white-space: nowrap;
+  }
+
+  /* ─── 04 · Agents IA + Jonction verticale + OTTO-bench ─── */
+  .op-out {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+  }
+
+  .op-pierre {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 11px;
+    border-radius: 4px;
+    border: 1px solid var(--op-line-mid);
+    background: var(--op-surface);
+    transition:
+      border-color 160ms ease,
+      background-color 160ms ease;
+  }
+
+  .op-pierre.is-on {
+    border-color: rgba(59, 227, 142, 0.68);
+    background: #0e1e1d;
+  }
+  .op-pierre-sprite {
+    width: 34px;
+    height: 34px;
+    image-rendering: pixelated;
+    flex: none;
+    transition: transform 90ms steps(2);
+  }
+  .op-pierre strong {
+    display: block;
+    font-size: 14px;
+    line-height: 1.15;
+  }
+  .op-pierre span {
+    display: block;
+    margin-top: 2px;
+    font-size: 11px;
+    color: var(--op-muted);
+  }
+
+  .op-peers {
+    margin-top: 7px;
+    padding: 8px 11px;
+    border-radius: 4px;
+    border: 1px solid var(--op-line);
+    background: var(--op-surface);
+    transition:
+      border-color 160ms ease,
+      background-color 160ms ease;
+  }
+
+  .op-peers.is-on {
+    border-color: rgba(71, 214, 255, 0.52);
+    background: #0f1b28;
+  }
+  .op-peers strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .op-peers span {
+    display: block;
+    margin-top: 2px;
+    font-size: 10.6px;
+    color: var(--op-muted);
+  }
+
+  .op-vdrop {
+    position: relative;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .op-vdrop-track {
+    width: 2px;
+    height: 100%;
+    background: var(--op-line-mid);
+    transition: background-color 140ms steps(2);
+  }
+  .op-vdrop.is-on .op-vdrop-track {
+    background: var(--op-mint);
+  }
+
+  .op-vdrop-pkt {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 6px;
+    height: 6px;
+    margin-left: -3px;
+    background: var(--op-lime);
+    opacity: 0;
+  }
+
+  .op-bench {
+    padding: 10px 11px;
+    border-radius: 4px;
+    border: 1px solid var(--op-line);
+    background: var(--op-deep);
+    transition:
+      border-color 180ms ease,
+      background-color 180ms ease;
+  }
+
+  .op-bench.is-on {
+    border-color: rgba(196, 255, 61, 0.65);
+    background: #0d1614;
+  }
+
+  .op-bench-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .op-score {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 2px;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .op-score strong {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--op-lime);
+  }
+  .op-score span {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--op-muted);
+  }
+  .op-bench-meta {
+    text-align: right;
+    line-height: 1.25;
+  }
+  .op-bench-meta strong {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+  .op-bench-meta span {
+    font-size: 10.3px;
+    color: var(--op-muted);
+  }
+  .op-bench-meta b {
+    color: var(--op-mint);
+    font-weight: 700;
+  }
+
+  .op-matrix {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 3px;
+  }
+
+  .op-matrix i {
+    display: block;
+    aspect-ratio: 1;
+    background: #171f30;
+    transition: background-color 90ms steps(1);
+  }
+  .op-matrix i.is-flash {
+    background: #ffffff;
+  }
+  .op-matrix i.is-on {
+    background: var(--op-mint);
+  }
+  .op-matrix i.is-top {
+    background: var(--op-lime);
+  }
+  .op-matrix i.is-shimmer {
+    background: #a8ff8e;
+  }
+  .op-matrix i.is-miss {
+    background: transparent;
+    border: 1px dashed rgba(164, 186, 232, 0.34);
+  }
+
+  @media (max-width: 1080px) {
+    .op-progress {
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .op-pseg {
+      grid-column: auto;
+    }
+    .op-rails,
+    .op-frontier,
+    .op-push,
+    .op-gap {
+      display: none;
+    }
+    .op-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .op-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
